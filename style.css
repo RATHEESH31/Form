@@ -1,0 +1,93 @@
+.container
+{
+    height: 550px;
+    width: 650px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    box-shadow: 0px 0px 25px rgb(0, 0, 0);
+    background-color: rgb(245, 171, 185);
+    margin-top: 150px;
+    margin-left: 450px;
+    display: flex;
+}
+img
+{
+    height:auto;
+    object-fit: cover;
+    width: 400px;
+    border-radius: 10px 0px 0px 10px;
+}
+.regforms
+{
+    padding-left: 10px;
+    padding-top: 49px;
+}
+h3
+{
+    margin-top: -41px;
+}
+.fullname
+{
+    padding-left: -150px;
+    padding-top: 1px;
+}
+.email
+{
+    padding-top: 15px;
+}
+.username
+{
+    padding-top: 15px;
+}
+.date
+{
+    padding-top: 15px;
+}
+.gender
+{
+        padding-top: 15px;
+}
+.m
+{
+    padding-left: 9px;
+    padding-top: 5px;
+}
+.f
+{
+    padding-left: 9px;
+    padding-top: 5px;
+}
+.password
+{
+    padding-top: 15px;
+}
+.age
+{
+    padding-top: 15px;
+}
+.a
+{
+    padding-left: 7px;
+    font-size: small;
+    padding-top: 20px;
+}
+.b
+{
+    padding-left: 75px;
+    padding-top: 20px;
+}
+button
+{
+    background-color: rgb(193, 86, 131);
+}
+.img1
+{
+    height: 500px;
+}
+body
+{
+    margin-top: 30px;
+    background-image: url("https://i.pinimg.com/1200x/9f/3f/62/9f3f6250d6da50eb0b277472a4b3d731.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
